@@ -1,0 +1,13 @@
+import React from "react";
+class Footer extends React.Component {
+  render() {  
+    console.log(this.props);
+    
+    return (
+      <footer>
+        <h2>end of react</h2>
+      </footer>
+    );
+  }
+}
+export default Footer;
